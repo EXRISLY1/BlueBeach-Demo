@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bluebeachclub.com.tr/">
+
+    <!-- Primary SEO -->
+    <title>Blue Beach Club | Yapraklı Koy Silifke Mersin - Premium Akdeniz Beach Club</title>
+    <meta name="description" content="Blue Beach Club, Yapraklı Koy Silifke Mersin'in en güzel koyunda kristal berrak deniz, lüks plaj hizmetleri, premium restoran ve unutulmaz Akdeniz deneyimi sunuyor.">
+    <meta name="keywords" content="Blue Beach Club, Yapraklı Koy, Silifke Beach Club, Mersin Beach Club, Silifke restoran, Akdeniz beach club, deniz manzaralı restoran, Silifke deniz">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Blue Beach Club | Yapraklı Koy - Silifke, Mersin">
+    <meta property="og:description" content="Akdeniz'in en güzel koylarından birinde kristal berrak deniz, lüks plaj ve premium restoran deneyimi.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blue Beach Club | Yapraklı Koy Silifke">
+    <meta name="twitter:description" content="Akdeniz'in en güzel koyunda premium beach club ve restoran deneyimi.">
+
+    <!-- Schema.org: LocalBusiness + Restaurant -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Restaurant", "BeachBar"],
+      "name": "Blue Beach Club",
+      "description": "Yapraklı Koy, Silifke, Mersin'de kristal berrak deniz manzaralı premium beach club ve restoran.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Silifke",
+        "addressRegion": "Mersin",
+        "addressCountry": "TR"
+      },
+      "priceRange": "$$$",
+      "openingHours": "Mo-Su 09:00-23:00",
+      "servesCuisine": ["Deniz Ürünleri", "Izgara", "Pizza", "Kokteyl", "Kahvaltı"]
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Blue Beach Club nerede?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Blue Beach Club, Yapraklı Koy, Silifke, Mersin'de yer almaktadır." }
+        },
+        {
+          "@type": "Question",
+          "name": "Blue Beach Club rezervasyon yapılıyor mu?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Evet, web sitemizden veya WhatsApp hattımızdan rezervasyon yapabilirsiniz." }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Remixicons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- Particles -->
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader" role="status" aria-label="Yükleniyor">
+        <div class="pre-inner">
+            <div class="pre-waves" aria-hidden="true">
+                <div class="pw"></div><div class="pw"></div><div class="pw"></div><div class="pw"></div><div class="pw"></div>
+            </div>
+            <h2 class="pre-brand">BLUE BEACH CLUB</h2>
+            <p class="pre-loc">Yapraklı Koy · Silifke · Mersin</p>
+            <div class="pre-bar"><div class="pre-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Ana Menü">
+        <div class="nav-wrap">
+            <a href="#hero" class="nav-logo" aria-label="Blue Beach Club Ana Sayfa">
+                <i class="ri-water-flash-line logo-icon" aria-hidden="true"></i>
+                <div class="logo-words">
+                    <span class="logo-blue">BLUE</span>
+                    <span class="logo-bc">BEACH CLUB</span>
+                </div>
+            </a>
+            <ul class="nav-links" role="list">
+                <li><a href="#about" class="nav-link">Hakkımızda</a></li>
+                <li><a href="#services" class="nav-link">Hizmetler</a></li>
+                <li><a href="#menu" class="nav-link">Menü</a></li>
+                <li><a href="#gallery" class="nav-link">Galeri</a></li>
+                <li><a href="#location" class="nav-link">Konum</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn-primary magnetic" aria-label="Rezervasyon Yap">Rezervasyon</a>
+                <button class="burger" id="burger" aria-label="Mobil Menüyü Aç" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mob-menu" id="mobMenu" role="dialog" aria-label="Mobil Menü">
+        <button class="mob-x" id="mobX" aria-label="Menüyü Kapat"><i class="ri-close-line" aria-hidden="true"></i></button>
+        <ul role="list">
+            <li><a href="#about">Hakkımızda</a></li>
+            <li><a href="#services">Hizmetler</a></li>
+            <li><a href="#menu">Menü</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#location">Konum</a></li>
+            <li><a href="#contact" class="mob-cta">Rezervasyon Yap</a></li>
+        </ul>
+        <div class="mob-soc">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+        </div>
+    </div>
+
+    <main id="main-content">
+
+        <!-- ========== 1. HERO ========== -->
+        <section id="hero" class="hero" aria-label="Ana Sayfa Hero">
+            <div class="hero-media" id="heroMedia">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2400&auto=format&fit=crop"
+                     alt="Yapraklı Koy Silifke Mersin - Blue Beach Club kristal berrak deniz manzarası"
+                     class="hero-img" fetchpriority="high">
+                <div class="hero-grad"></div>
+                <!-- Shimmer / water reflection -->
+                <div class="water-shimmer" aria-hidden="true"></div>
+            </div>
+
+            <!-- Animated waves -->
+            <div class="hero-waves" aria-hidden="true">
+                <div class="hw hw1"></div>
+                <div class="hw hw2"></div>
+                <div class="hw hw3"></div>
+            </div>
+
+            <div class="hero-body" id="heroBody">
+                <p class="hero-badge fade-in-hero">✦ Yapraklı Koy · Silifke · Mersin ✦</p>
+                <h1 class="hero-h1">
+                    <span class="hl hl1">BLUE</span>
+                    <span class="hl hl2">BEACH</span>
+                    <span class="hl hl3">CLUB</span>
+                </h1>
+                <p class="hero-sub fade-in-hero">Akdeniz'i Hiç Bu Kadar Güzel Yaşamadınız</p>
+                <div class="hero-actions fade-in-hero">
+                    <a href="#contact" class="btn-primary magnetic">
+                        <i class="ri-calendar-check-line" aria-hidden="true"></i> Yerinizi Ayırtın
+                    </a>
+                    <a href="#menu" class="btn-glass magnetic">
+                        <i class="ri-restaurant-2-line" aria-hidden="true"></i> Menüyü İnceleyin
+                    </a>
+                    <a href="https://wa.me/905001234567" class="btn-glass magnetic" target="_blank" rel="noopener" aria-label="WhatsApp ile iletişim">
+                        <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="scroll-cue fade-in-hero" aria-hidden="true">
+                <div class="sc-line"></div>
+                <span>Keşfet</span>
+            </div>
+        </section>
+
+        <!-- ========== 2. ABOUT ========== -->
+        <section id="about" class="about-sec sec-pad" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-layout">
+                    <div class="about-media-col">
+                        <div class="ab-img-lg reveal-img" role="img" aria-label="Blue Beach Club plaj manzarası">
+                            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1500&auto=format&fit=crop"
+                                 alt="Blue Beach Club, Yapraklı Koy plaj manzarası, Silifke Mersin" loading="lazy">
+                            <div class="ab-border-glow" aria-hidden="true"></div>
+                        </div>
+                        <div class="ab-img-sm reveal-img delay-2" role="img" aria-label="Kokteyl servisi">
+                            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=800&auto=format&fit=crop"
+                                 alt="Blue Beach Club kokteyl servisi" loading="lazy">
+                        </div>
+                        <div class="ab-badge">
+                            <i class="ri-star-fill" aria-hidden="true"></i>
+                            <span class="ab-rating">4.7</span>
+                            <span class="ab-lbl">Google Puanı</span>
+                        </div>
+                    </div>
+                    <div class="about-text-col">
+                        <span class="sec-label">Biz Kimiz?</span>
+                        <h2 id="about-title" class="sec-title">Akdeniz'in En Güzel<br><em>Koyunda Bir Cennet</em></h2>
+                        <p class="ab-para fade-up">Blue Beach Club, Yapraklı Koy'un turkuaz sularına kurulmuş premium bir sahil deneyimi sunar. Kristal berrak denizi, özel güneşlik alanları, lüks kabinlerimiz ve Akdeniz mutfağının en seçkin lezzetleriyle her anınızı unutulmaz kılıyoruz.</p>
+                        <div class="feat-cards fade-up">
+                            <div class="fc"><i class="ri-water-flash-line" aria-hidden="true"></i><span>Kristal Berrak Deniz</span></div>
+                            <div class="fc"><i class="ri-hotel-bed-line" aria-hidden="true"></i><span>Özel Plaj</span></div>
+                            <div class="fc"><i class="ri-restaurant-2-line" aria-hidden="true"></i><span>Restoran</span></div>
+                            <div class="fc"><i class="ri-goblet-line" aria-hidden="true"></i><span>Kokteyl Barı</span></div>
+                            <div class="fc"><i class="ri-eye-line" aria-hidden="true"></i><span>Deniz Manzarası</span></div>
+                            <div class="fc"><i class="ri-heart-2-line" aria-hidden="true"></i><span>Aile Dostu</span></div>
+                            <div class="fc"><i class="ri-vip-crown-line" aria-hidden="true"></i><span>VIP Deneyim</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 3. EXPERIENCE ========== -->
+        <section id="experience" class="exp-sec" aria-labelledby="exp-title">
+            <div class="exp-bg parallax-bg">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2000&auto=format&fit=crop"
+                     alt="Akdeniz deniz manzarası Blue Beach Club" class="exp-img" loading="lazy">
+                <div class="exp-overlay" aria-hidden="true"></div>
+                <div class="exp-rays" aria-hidden="true">
+                    <div class="er er1"></div><div class="er er2"></div><div class="er er3"></div>
+                </div>
+            </div>
+            <div class="exp-waves-anim" aria-hidden="true">
+                <div class="ew ew1"></div><div class="ew ew2"></div>
+            </div>
+            <div class="container exp-content">
+                <span class="sec-label" style="color:var(--sand)">Neden Blue Beach?</span>
+                <h2 id="exp-title" class="sec-title fade-up" style="color:#fff;font-size:clamp(3rem,9vw,9rem);line-height:1">AKDENİZ<br><em style="color:var(--turquoise)">DENEYİMİ</em></h2>
+                <div class="exp-glass-cards fade-up">
+                    <div class="egc">
+                        <i class="ri-water-flash-line" aria-hidden="true"></i>
+                        <h4>Kristal Temiz Su</h4>
+                        <p>Yapraklı Koy'un eşsiz berraklıkta, tertemiz Akdeniz sularında yüzün.</p>
+                    </div>
+                    <div class="egc">
+                        <i class="ri-sun-line" aria-hidden="true"></i>
+                        <h4>Gün Boyu Şezlong</h4>
+                        <p>Premium güneşlik ve VIP kabinlerimizde gün boyu konforlu deniz keyfi.</p>
+                    </div>
+                    <div class="egc">
+                        <i class="ri-restaurant-2-line" aria-hidden="true"></i>
+                        <h4>Deniz Kenarı Restoran</h4>
+                        <p>Ayaklarınızın altındaki denizle taze Akdeniz lezzetlerinin tadını çıkarın.</p>
+                    </div>
+                </div>
+                <!-- Stats -->
+                <div class="exp-stats fade-up">
+                    <div class="es"><span class="es-n" data-target="4.7" data-decimal="true">4.7</span><i class="ri-star-fill" aria-hidden="true"></i><span class="es-l">Google Puanı</span></div>
+                    <div class="es-div" aria-hidden="true"></div>
+                    <div class="es"><span class="es-n">Her Gün</span><span class="es-l">Açık</span></div>
+                    <div class="es-div" aria-hidden="true"></div>
+                    <div class="es"><span class="es-n">09:00</span><span class="es-l">Açılış Saati</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 4. BEACH SERVICES ========== -->
+        <section id="services" class="services-sec sec-pad" aria-labelledby="services-title">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="sec-label">Plaj Hizmetlerimiz</span>
+                    <h2 id="services-title" class="sec-title">Her Şey Düşünüldü</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-hotel-bed-line" aria-hidden="true"></i></div>
+                        <h3>Şezlong & Güneşlik</h3>
+                        <p>Premium şezlonglar ve güneşliklerle gün boyu rahat deniz keyfi.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-vip-crown-line" aria-hidden="true"></i></div>
+                        <h3>VIP Bölüm</h3>
+                        <p>Özel servis, ayrıcalıklı alan ve kişiye özel deniz deneyimi.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-home-4-line" aria-hidden="true"></i></div>
+                        <h3>Özel Kabin</h3>
+                        <p>Gizlilik ve konfor bir arada, denize sıfır özel kabin alanlarımız.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-restaurant-line" aria-hidden="true"></i></div>
+                        <h3>Plaj Restoranı</h3>
+                        <p>Deniz kenarında taze malzemelerle hazırlanan Akdeniz mutfağı.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-goblet-line" aria-hidden="true"></i></div>
+                        <h3>Kokteyl Barı</h3>
+                        <p>İmza kokteyller ve geniş içecek menüsüyle gün boyu keyif.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-anchor-line" aria-hidden="true"></i></div>
+                        <h3>Denize Doğrudan Giriş</h3>
+                        <p>Kristal berrak suya doğrudan erişim, pontoon ve yüzme platformu.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-car-line" aria-hidden="true"></i></div>
+                        <h3>Ücretsiz Otopark</h3>
+                        <p>Geniş ve güvenli ücretsiz otopark alanı misafirlerimize sunuluyor.</p>
+                    </div>
+                    <div class="svc-card fade-up">
+                        <div class="svc-icon"><i class="ri-contrast-drop-2-line" aria-hidden="true"></i></div>
+                        <h3>Duş & Soyunma</h3>
+                        <p>Modern duş ve soyunma kabinleri ile tam konfor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 5. MENU ========== -->
+        <section id="menu" class="menu-sec sec-pad" aria-labelledby="menu-title">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="sec-label">Lezzetlerimiz</span>
+                    <h2 id="menu-title" class="sec-title">Menümüzü Keşfedin</h2>
+                </div>
+                <div class="menu-tabs fade-up" role="tablist" aria-label="Menü Kategorileri">
+                    <button class="mtab active" data-cat="deniz" role="tab" aria-selected="true">Deniz Ürünleri</button>
+                    <button class="mtab" data-cat="izgara" role="tab" aria-selected="false">Izgara</button>
+                    <button class="mtab" data-cat="pizza" role="tab" aria-selected="false">Pizza</button>
+                    <button class="mtab" data-cat="burger" role="tab" aria-selected="false">Burger</button>
+                    <button class="mtab" data-cat="kahvalti" role="tab" aria-selected="false">Kahvaltı</button>
+                    <button class="mtab" data-cat="tatli" role="tab" aria-selected="false">Tatlı & Kahve</button>
+                    <button class="mtab" data-cat="kokteyl" role="tab" aria-selected="false">İçecekler</button>
+                </div>
+                <div class="menu-grid" id="menuGrid" role="tabpanel">
+                    <!-- Deniz Ürünleri -->
+                    <article class="mcard fade-up" data-cat="deniz">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1559564484-4371f36e8d8b?q=80&w=800&auto=format&fit=crop" alt="Izgara Levrek - Blue Beach Club Silifke" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Izgara Levrek</h3><span class="mprice">₺480</span></div>
+                            <p>Günlük taze levrek, Akdeniz otları, zeytinyağı ve limon ile fırınlanmış.</p>
+                        </div>
+                    </article>
+                    <article class="mcard fade-up" data-cat="deniz">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1562802378-063ec186a863?q=80&w=800&auto=format&fit=crop" alt="Karides Güveç - Blue Beach Club" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Karides Güveç</h3><span class="mprice">₺380</span></div>
+                            <p>Taze karides, domates sosu, sarımsak ve taze maydanoz ile güveçte.</p>
+                        </div>
+                    </article>
+                    <!-- Izgara -->
+                    <article class="mcard fade-up" data-cat="izgara" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=800&auto=format&fit=crop" alt="Blue Izgara Tabağı" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Blue Izgara Tabağı</h3><span class="mprice">₺560</span></div>
+                            <p>Dana bonfile, köfte, piliç şiş ve yanında taze söğüş ile mevsim salata.</p>
+                        </div>
+                    </article>
+                    <!-- Pizza -->
+                    <article class="mcard fade-up" data-cat="pizza" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=800&auto=format&fit=crop" alt="Deniz Ürünleri Pizza Blue Beach" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Deniz Ürünleri Pizza</h3><span class="mprice">₺420</span></div>
+                            <p>Karides, midye, krema sos, kapari ve taze fesleğenle çıtır taş fırın hamur.</p>
+                        </div>
+                    </article>
+                    <article class="mcard fade-up" data-cat="pizza" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=800&auto=format&fit=crop" alt="Akdeniz Pizza" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Akdeniz Pizza</h3><span class="mprice">₺360</span></div>
+                            <p>Zeytin, feta, roka, kiraz domates ve bol zeytinyağı ile Akdeniz yorumu.</p>
+                        </div>
+                    </article>
+                    <!-- Burger -->
+                    <article class="mcard fade-up" data-cat="burger" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop" alt="Blue Burger" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Blue Burger</h3><span class="mprice">₺380</span></div>
+                            <p>200g dana köfte, karamelize soğan, özel mavi sos, cheddar ve brioche ekmek.</p>
+                        </div>
+                    </article>
+                    <!-- Kahvaltı -->
+                    <article class="mcard fade-up" data-cat="kahvalti" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=800&auto=format&fit=crop" alt="Sahil Kahvaltısı Blue Beach Club" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Sahil Kahvaltısı</h3><span class="mprice">₺350</span></div>
+                            <p>Deniz manzarası eşliğinde; taze peynirler, ballar, reçeller ve sınırsız çay.</p>
+                        </div>
+                    </article>
+                    <!-- Tatlı & Kahve -->
+                    <article class="mcard fade-up" data-cat="tatli" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1563805042-7684c8e9e533?q=80&w=800&auto=format&fit=crop" alt="Limonlu Cheesecake" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Limonlu Cheesecake</h3><span class="mprice">₺190</span></div>
+                            <p>Akdeniz limonu ve taze kremalı dolgusuyla serçe parmak tattıran cheesecake.</p>
+                        </div>
+                    </article>
+                    <!-- İçecekler -->
+                    <article class="mcard fade-up" data-cat="kokteyl" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?q=80&w=800&auto=format&fit=crop" alt="Blue Lagoon Kokteyl" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Blue Lagoon</h3><span class="mprice">₺250</span></div>
+                            <p>Mavi karacao, votka, limon ve soda ile denizin rengini kadehinize taşıyın.</p>
+                        </div>
+                    </article>
+                    <article class="mcard fade-up" data-cat="kokteyl" style="display:none">
+                        <div class="mcard-img"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=800&auto=format&fit=crop" alt="Gün Batımı Kokteyli" loading="lazy"></div>
+                        <div class="mcard-body">
+                            <div class="mcard-top"><h3>Gün Batımı</h3><span class="mprice">₺230</span></div>
+                            <p>Portakal suyu, nar şurubu ve tequila ile gün batımının renkleri kadehinizde.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 6. GALLERY ========== -->
+        <section id="gallery" class="gallery-sec sec-pad" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-label">Anlarımız</span>
+                    <h2 id="gallery-title" class="sec-title">Blue Beach'ten Kareler</h2>
+                </div>
+                <div class="masonry" role="list">
+                    <div class="mi reveal-img" role="listitem"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1500&auto=format&fit=crop" alt="Yapraklı Koy kristal berrak deniz" loading="lazy"></div>
+                    <div class="mi reveal-img" role="listitem"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1500&auto=format&fit=crop" alt="Blue Beach Club plaj manzarası" loading="lazy"></div>
+                    <div class="mi reveal-img" role="listitem"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1500&auto=format&fit=crop" alt="Blue Beach Club restoran" loading="lazy"></div>
+                    <div class="mi reveal-img" role="listitem"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1500&auto=format&fit=crop" alt="Blue Beach Club kokteyl" loading="lazy"></div>
+                    <div class="mi reveal-img" role="listitem"><img src="https://images.unsplash.com/photo-1559564484-4371f36e8d8b?q=80&w=1500&auto=format&fit=crop" alt="Blue Beach Club taze balık" loading="lazy"></div>
+                    <div class="mi reveal-img" role="listitem"><img src="https://images.unsplash.com/photo-1502301103665-0b95cc738daf?q=80&w=1500&auto=format&fit=crop" alt="Akdeniz gün batımı Blue Beach" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 7. REVIEWS ========== -->
+        <section class="reviews-sec sec-pad" aria-labelledby="reviews-title">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="sec-label">Misafir Görüşleri</span>
+                    <h2 id="reviews-title" class="sec-title">Misafirlerimiz Ne Dedi?</h2>
+                </div>
+                <div class="rev-grid">
+                    <article class="rev-card glass fade-up">
+                        <div class="rev-top">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop" alt="Misafir Zeynep K." loading="lazy">
+                            <div><strong>Zeynep K.</strong><div class="rev-stars" aria-label="5 yıldız">★★★★★</div></div>
+                        </div>
+                        <p>"Yapraklı Koy gerçekten Akdeniz'in gizli cenneti. Blue Beach'in hizmeti ve yemekleri mükemmel. Balık ve deniz ürünleri inanılmaz tazeydi. Kesinlikle tekrar geleceğiz!"</p>
+                        <span class="rev-src">Google Yorumu · Silifke Beach Club</span>
+                    </article>
+                    <article class="rev-card glass fade-up" style="transition-delay:.15s">
+                        <div class="rev-top">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Misafir Emre T." loading="lazy">
+                            <div><strong>Emre T.</strong><div class="rev-stars" aria-label="5 yıldız">★★★★★</div></div>
+                        </div>
+                        <p>"Mersin'in en güzel beach club'ı diyebilirim. Deniz kristal, şezlonglar konforlu, servis hızlı. Akşam gün batımını izlerken içtiğimiz kokteyller unutulmazdı."</p>
+                        <span class="rev-src">Google Yorumu · Yapraklı Koy</span>
+                    </article>
+                    <article class="rev-card glass fade-up" style="transition-delay:.3s">
+                        <div class="rev-top">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop" alt="Misafir Hülya M." loading="lazy">
+                            <div><strong>Hülya M.</strong><div class="rev-stars" aria-label="4 yıldız">★★★★☆</div></div>
+                        </div>
+                        <p>"Ailecek harika vakit geçirdik. Çocuklar için deniz çok güvenli, servis çok ilgiliydi. Sahil kahvaltısı eşsizdi. Silifke'ye gelenlerin mutlaka uğraması gereken bir yer."</p>
+                        <span class="rev-src">Google Yorumu · Silifke Mersin</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 8. LOCATION ========== -->
+        <section id="location" class="loc-sec sec-pad" aria-labelledby="loc-title">
+            <div class="container">
+                <div class="loc-layout">
+                    <div class="loc-info fade-up">
+                        <span class="sec-label">Bizi Bulun</span>
+                        <h2 id="loc-title" class="sec-title">Yapraklı Koy'da<br>Sizi Bekliyoruz</h2>
+                        <address class="loc-address">
+                            <div class="loc-row">
+                                <i class="ri-map-pin-2-line" aria-hidden="true"></i>
+                                <div>
+                                    <h3>Adres</h3>
+                                    <p>Yapraklı Koy, Silifke, Mersin, Türkiye</p>
+                                </div>
+                            </div>
+                            <div class="loc-row">
+                                <i class="ri-time-line" aria-hidden="true"></i>
+                                <div>
+                                    <h3>Çalışma Saatleri</h3>
+                                    <p>Her gün 09:00 – 23:00</p>
+                                </div>
+                            </div>
+                            <div class="loc-row">
+                                <i class="ri-phone-line" aria-hidden="true"></i>
+                                <div>
+                                    <h3>Telefon</h3>
+                                    <p><a href="tel:+905001234567" aria-label="Blue Beach Club telefon">+90 500 123 45 67</a></p>
+                                </div>
+                            </div>
+                            <div class="loc-row">
+                                <i class="ri-parking-box-line" aria-hidden="true"></i>
+                                <div>
+                                    <h3>Otopark</h3>
+                                    <p>Geniş ücretsiz otopark mevcuttur.</p>
+                                </div>
+                            </div>
+                        </address>
+                        <div class="loc-btns">
+                            <a href="https://wa.me/905001234567" class="btn-primary magnetic" target="_blank" rel="noopener" aria-label="WhatsApp ile rezervasyon">
+                                <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp
+                            </a>
+                            <a href="tel:+905001234567" class="btn-outline magnetic" aria-label="Blue Beach Club ara">
+                                <i class="ri-phone-line" aria-hidden="true"></i> Ara
+                            </a>
+                        </div>
+                    </div>
+                    <div class="map-box fade-up" aria-label="Blue Beach Club harita konumu">
+                        <iframe
+                            title="Blue Beach Club Harita Konumu - Yapraklı Koy Silifke"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50000!2d33.93!3d36.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDIxJzAwLjAiTiAzM8KwNTUnNDguMCJF!5e0!3m2!1str!2str!4v1700000000!5m2!1str!2str"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 9. CONTACT ========== -->
+        <section id="contact" class="contact-sec sec-pad" aria-labelledby="contact-title">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="sec-label">Rezervasyon</span>
+                    <h2 id="contact-title" class="sec-title">Yerinizi Şimdi Ayırtın</h2>
+                    <p class="contact-desc fade-up">Deniz manzaralı masanızı veya VIP şezlongunuzu rezerve edin. En kısa sürede sizinle iletişime geçeceğiz.</p>
+                </div>
+                <form class="res-form glass fade-up" id="resForm" novalidate aria-label="Rezervasyon Formu">
+                    <div class="form-row">
+                        <div class="ff">
+                            <input type="text" id="adsoyad" placeholder=" " required aria-required="true" autocomplete="name">
+                            <label for="adsoyad">Adınız Soyadınız</label>
+                        </div>
+                        <div class="ff">
+                            <input type="tel" id="tel" placeholder=" " required aria-required="true" autocomplete="tel">
+                            <label for="tel">Telefon Numaranız</label>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="ff">
+                            <input type="date" id="tarih" placeholder=" " required aria-required="true">
+                            <label for="tarih">Rezervasyon Tarihi</label>
+                        </div>
+                        <div class="ff">
+                            <input type="number" id="kisi" min="1" max="100" placeholder=" " required aria-required="true">
+                            <label for="kisi">Kişi Sayısı</label>
+                        </div>
+                    </div>
+                    <div class="ff">
+                        <select id="hizmet" aria-label="Hizmet Türü">
+                            <option value="">Hizmet Türü Seçin</option>
+                            <option>Restoran Rezervasyonu</option>
+                            <option>Şezlong & Plaj</option>
+                            <option>VIP Kabin</option>
+                            <option>Özel Etkinlik</option>
+                        </select>
+                    </div>
+                    <div class="ff">
+                        <textarea id="notlar" rows="3" placeholder=" " aria-label="Özel istekleriniz"></textarea>
+                        <label for="notlar">Özel İstekleriniz (İsteğe Bağlı)</label>
+                    </div>
+                    <button type="submit" class="btn-primary w100 magnetic" aria-label="Rezervasyonu Gönder">
+                        <i class="ri-calendar-check-line" aria-hidden="true"></i> Rezervasyonu Gönder
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- FAQ (hidden, SEO only) -->
+        <section class="faq-hidden" aria-label="Sıkça Sorulan Sorular">
+            <h2>Blue Beach Club Hakkında Sıkça Sorulan Sorular</h2>
+            <details>
+                <summary>Blue Beach Club nerede?</summary>
+                <p>Blue Beach Club, Yapraklı Koy, Silifke, Mersin'de yer almaktadır.</p>
+            </details>
+            <details>
+                <summary>Blue Beach Club'ta rezervasyon yapılıyor mu?</summary>
+                <p>Evet, web sitemizden, telefonla veya WhatsApp üzerinden rezervasyon yapabilirsiniz.</p>
+            </details>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" role="presentation">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#0B1622"/>
+            </svg>
+        </div>
+        <div class="footer-body">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <i class="ri-water-flash-line" aria-hidden="true"></i>
+                            <div>
+                                <span class="fl-blue">BLUE</span>
+                                <span class="fl-bc">BEACH CLUB</span>
+                                <span class="fl-loc">Yapraklı Koy · Silifke · Mersin</span>
+                            </div>
+                        </div>
+                        <p>Akdeniz'in en güzel koylarından birinde unutulmaz plaj deneyimi, premium restoran ve lüks hizmet.</p>
+                        <nav aria-label="Sosyal Medya">
+                            <div class="footer-soc">
+                                <a href="#" aria-label="Blue Beach Club Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Blue Beach Club WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Blue Beach Club Google Maps"><i class="ri-map-pin-line" aria-hidden="true"></i></a>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Hızlı Bağlantılar</h3>
+                        <ul>
+                            <li><a href="#about">Hakkımızda</a></li>
+                            <li><a href="#services">Hizmetler</a></li>
+                            <li><a href="#menu">Menü</a></li>
+                            <li><a href="#gallery">Galeri</a></li>
+                            <li><a href="#contact">Rezervasyon</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Çalışma Saatleri</h3>
+                        <ul class="hours">
+                            <li><span>Pazartesi – Cuma</span><span>09:00 – 23:00</span></li>
+                            <li><span>Cumartesi</span><span>09:00 – 24:00</span></li>
+                            <li><span>Pazar</span><span>09:00 – 22:00</span></li>
+                            <li><span>Resmi Tatiller</span><span>09:00 – 23:00</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Blue Beach Club · Yapraklı Koy, Silifke, Mersin. Tüm Hakları Saklıdır.</p>
+                    <p class="credit">Designed by <a href="#" rel="noopener">Utku Studio</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
